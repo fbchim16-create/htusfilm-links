@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTUSFILM — Mes réseaux</title>
+  <meta name="description" content="Tous les réseaux HTUSFILM : Instagram, Facebook, TikTok, YouTube." />
+  <style>
+    :root{
+      /* Palette inspirée de ton logo */
+      --bg: #050505;
+      --card: rgba(15, 15, 15, 0.78);
+      --stroke: rgba(255, 215, 0, 0.22);
+      --text: #ffffff;
+      --muted: rgba(255,255,255,0.72);
+
+      /* Or/jaune (logo) */
+      --gold: #f2d21a;
+      --gold2: #caa400;
+
+      --shadow: 0 18px 60px rgba(0,0,0,0.60);
+    }
+
+    *{ box-sizing:border-box; }
+
+    body{
+      margin:0;
+      min-height:100vh;
+      display:grid;
+      place-items:center;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      color: var(--text);
+      background:
+        radial-gradient(900px 520px at 50% 0%, rgba(242,210,26,0.18) 0%, transparent 60%),
+        radial-gradient(700px 420px at 15% 110%, rgba(242,210,26,0.12) 0%, transparent 60%),
+        linear-gradient(180deg, #050505 0%, #070707 100%);
+    }
+
+    .wrap{ width:min(560px, 92vw); padding: 22px 0; }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,215,0,0.06), transparent 38%), var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      padding: 20px;
+      backdrop-filter: blur(10px);
+    }
+
+    .top{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      margin-bottom: 14px;
+    }
+
+    .logo{
+      width:86px;
+      height:86px;
+      border-radius: 18px;
+      overflow:hidden;
+      flex: 0 0 auto;
+      border: 1px solid rgba(242,210,26,0.28);
+      background: #000;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+    }
+    .logo img{
+      width:100%;
+      height:100%;
+      object-fit: cover;
+      display:block;
+    }
+
+    h1{
+      margin:0;
+      font-size: 22px;
+      letter-spacing: .6px;
+      line-height: 1.12;
+    }
+    .tagline{
+      margin:6px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .pill{
+      margin-left:auto;
+      font-size: 12px;
+      color: rgba(255,255,255,0.78);
+      border: 1px solid rgba(242,210,26,0.22);
+      background: rgba(242,210,26,0.06);
+      padding: 7px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .grid{ display:grid; gap:10px; margin-top: 12px; }
+
+    a.btn{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      padding:12px 14px;
+      border-radius: 14px;
+      text-decoration:none;
+      color: var(--text);
+      border: 1px solid rgba(242,210,26,0.22);
+      background: rgba(0,0,0,0.35);
+      transition: transform .06s ease, background .2s ease, border-color .2s ease;
+    }
+    a.btn:hover{
+      transform: translateY(-1px);
+      background: rgba(242,210,26,0.08);
+      border-color: rgba(242,210,26,0.38);
+    }
+
+    .ico{
+      width:22px;
+      height:22px;
+      display:inline-block;
+      color: var(--gold);
+      flex: 0 0 auto;
+    }
+
+    .label{ font-weight: 700; letter-spacing: .2px; }
+    .hint{
+      margin-top: 14px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.62);
+    }
+
+    .footer{
+      margin-top: 14px;
+      display:flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      color: rgba(255,255,255,0.55);
+      font-size: 11px;
+    }
+    .gold{
+      color: var(--gold);
+      text-shadow: 0 0 18px rgba(242,210,26,0.18);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="top">
+        <div class="logo" title="HTUSFILM">
+          <!-- Mets ton fichier logo dans le repo et nomme-le logo.png -->
+          <img src="logo.jpg" alt="Logo HTUSFILM" />
+        </div>
+
+        <div>
+          <h1>HTUS<span class="gold">FILM</span></h1>
+          <div class="tagline">Retrouve-moi sur Instagram, Facebook, TikTok & YouTube</div>
+        </div>
+
+        <div class="pill">Liens officiels</div>
+      </div>
+
+      <div class="grid">
+        <a class="btn" href="https://www.instagram.com/htusfilm?igsh=MThuOXIwMW52eHNyMQ==" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="4" y="4" width="16" height="16" rx="4"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17" cy="7" r="1"></circle>
+          </svg>
+          <span class="label">Instagram</span>
+        </a>
+
+        <a class="btn" href="https://www.facebook.com/share/1SfHkYctwy/" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 8h3V5h-3c-2 0-4 2-4 4v3H7v3h3v6h3v-6h3l1-3h-4V9c0-.6.4-1 1-1z"/>
+          </svg>
+          <span class="label">Facebook</span>
+        </a>
+
+        <a class="btn" href="https://www.tiktok.com/@htusfilm?_r=1&_t=ZS-92U0xVfMVur" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 4v10.2a3.8 3.8 0 1 1-2-3.4V6c2 2 4.2 3 6 3V6c-1.5 0-3.6-1-4-2z"/>
+          </svg>
+          <span class="label">TikTok</span>
+        </a>
+
+        <a class="btn" href="https://youtube.com/@htusfilm31?si=Veon8n8Xsbbqz9Hy" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="4" y="7" width="16" height="10" rx="3"></rect>
+            <path d="M11 10l4 2-4 2z" fill="currentColor" stroke="none"></path>
+          </svg>
+          <span class="label">YouTube</span>
+        </a>
+      </div>
+
+      <div class="hint">
+       Capturer l'amour, raconter votre histoire.
+      </div>
+
+      <div class="footer">
+        <div>© <span class="gold">HTUSFILM</span></div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
